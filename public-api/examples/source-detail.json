@@ -18,11 +18,11 @@
     "freshness_note": "Stale means nobody has re-read the source recently. It does not mean the source or the records derived from it are wrong.",
     "freshness_state": "observed",
     "href": "/api/v1/sources/drupal-security-advisories-core",
-    "last_observed_at": "2026-09-23T17:04:37Z",
+    "last_observed_at": "2026-12-12T09:38:49Z",
     "lifecycle": "active",
     "role": "Structured SA-CORE advisories from the Drupal.org node API, carrying affected-version expressions, published risk vectors, CVEs and fixed releases.",
     "site_url": "/sources/drupal-security-advisories-core/",
-    "snapshot_sha256": "sha256:b37d072cc4ce4e706870276008db1cb431afee486417b8661a82a662efdd3b1c",
+    "snapshot_sha256": "sha256:e027e6bb08c2a77da9ecf4f16edefbec3ad7a70a871b166eead9e83cc7a1f190",
     "source_id": "drupal-security-advisories-core",
     "title": "Drupal core security advisories (structured)",
     "trust": "authoritative"

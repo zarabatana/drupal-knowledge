@@ -1,0 +1,68 @@
+{
+  "affected_knowledge_ids": [],
+  "can_promote_to_knowledge": false,
+  "change_summary": {
+    "added_line_count": 13,
+    "added_sample": [
+      "Upcoming critical contributed project security release on December 9, 2026 - PSA-2026-12-08",
+      "Date:",
+      "2026-December-08",
+      "There will be a security release for a widely used contributed module on",
+      "December 9, 2026 between 17:00 and 21:00 UTC"
+    ],
+    "changed_region_count": 2,
+    "current_bytes": 8302,
+    "current_line_count": 142,
+    "deterministic": true,
+    "first_changed_line": 9,
+    "method": "normalized_line_diff",
+    "previous_bytes": 7839,
+    "previous_line_count": 136,
+    "removed_line_count": 7,
+    "removed_sample": [
+      "Drupal 7 End of Life - PSA-2025-01-06",
+      "Date:",
+      "2025-January-06",
+      "Drupal core version 7 has reached end of life, and is no longer community supported on Drupal.org. This means that new releases of Drupal 7 core and contributed…",
+      "What this means for you:"
+    ]
+  },
+  "current_hash": "sha256:e4def6a90012946edf07fcf1256e820cd2ed649625cb95e6af23a345f2dfbcf7",
+  "discovered_at": "2026-12-09T11:29:49Z",
+  "engine_version": "0.1",
+  "id": "source-change.drupal-security-psa.5b28704c3703e1bb",
+  "is_knowledge_proposal": false,
+  "kind": "security-source-change",
+  "previous_hash": "sha256:4122dc86c1c254caca3930f67e4dbd6a43eaabaee9f1b086b96c74860eb2338e",
+  "provenance": {
+    "acquired_at": "2026-12-09T11:29:49Z",
+    "acquired_by": {
+      "name": "drupal-knowledge-acquisition-engine",
+      "version": "0.1"
+    },
+    "acquisition_channel": "external_authoritative_source",
+    "canonical_url": "https://www.drupal.org/security/psa",
+    "category": "security",
+    "content_length": 8302,
+    "content_type": "text/html; charset=utf-8",
+    "content_window": {
+      "end": "Pages",
+      "start": "Security public service announcements"
+    },
+    "etag": "\"1796815792-1\"",
+    "fetch_url": "https://www.drupal.org/security/psa",
+    "http_status": 200,
+    "last_modified": "Wed, 09 Dec 2026 11:29:52 GMT",
+    "normalization": "html_text",
+    "trust": "authoritative"
+  },
+  "review": null,
+  "review_required": true,
+  "review_state": "pending_review",
+  "run_id": "run.20261209T112949.2b094738",
+  "source_id": "drupal-security-psa",
+  "source_url": "https://www.drupal.org/security/psa",
+  "status": "review_required",
+  "summary": "Registered source content changed. A human review must decide whether trusted Drupal knowledge is affected.",
+  "trust": "authoritative"
+}

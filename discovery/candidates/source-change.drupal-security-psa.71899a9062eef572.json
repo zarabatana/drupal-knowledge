@@ -1,0 +1,68 @@
+{
+  "affected_knowledge_ids": [],
+  "can_promote_to_knowledge": false,
+  "change_summary": {
+    "added_line_count": 13,
+    "added_sample": [
+      "Drupal 10 is end-of-life - PSA-2026-12-11",
+      "Date:",
+      "2026-December-11",
+      "Drupal 12.0.0 is now available",
+      ". In Drupal core's"
+    ],
+    "changed_region_count": 2,
+    "current_bytes": 8566,
+    "current_line_count": 149,
+    "deterministic": true,
+    "first_changed_line": 9,
+    "method": "normalized_line_diff",
+    "previous_bytes": 8302,
+    "previous_line_count": 142,
+    "removed_line_count": 6,
+    "removed_sample": [
+      "Third-Party Libraries and Supply Chains - PSA-2025-09-17",
+      "Date:",
+      "2025-September-17",
+      "Supply-chain attack via maintainer account takeover",
+      "Read more"
+    ]
+  },
+  "current_hash": "sha256:5e477c68eff08c3cdb50c4506bfcaf18209ed871ff9417902c8e139a959f772e",
+  "discovered_at": "2026-12-12T09:38:49Z",
+  "engine_version": "0.1",
+  "id": "source-change.drupal-security-psa.71899a9062eef572",
+  "is_knowledge_proposal": false,
+  "kind": "security-source-change",
+  "previous_hash": "sha256:e4def6a90012946edf07fcf1256e820cd2ed649625cb95e6af23a345f2dfbcf7",
+  "provenance": {
+    "acquired_at": "2026-12-12T09:38:49Z",
+    "acquired_by": {
+      "name": "drupal-knowledge-acquisition-engine",
+      "version": "0.1"
+    },
+    "acquisition_channel": "external_authoritative_source",
+    "canonical_url": "https://www.drupal.org/security/psa",
+    "category": "security",
+    "content_length": 8566,
+    "content_type": "text/html; charset=utf-8",
+    "content_window": {
+      "end": "Pages",
+      "start": "Security public service announcements"
+    },
+    "etag": "\"1797067766-1\"",
+    "fetch_url": "https://www.drupal.org/security/psa",
+    "http_status": 200,
+    "last_modified": "Sat, 12 Dec 2026 09:29:26 GMT",
+    "normalization": "html_text",
+    "trust": "authoritative"
+  },
+  "review": null,
+  "review_required": true,
+  "review_state": "pending_review",
+  "run_id": "run.20261212T093849.56a34d9b",
+  "source_id": "drupal-security-psa",
+  "source_url": "https://www.drupal.org/security/psa",
+  "status": "review_required",
+  "summary": "Registered source content changed. A human review must decide whether trusted Drupal knowledge is affected.",
+  "trust": "authoritative"
+}
