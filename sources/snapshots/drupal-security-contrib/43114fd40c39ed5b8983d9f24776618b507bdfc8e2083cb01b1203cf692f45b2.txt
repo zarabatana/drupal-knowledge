@@ -1,0 +1,769 @@
+Security advisories for contributed projects
+Show advisories for
+only Drupal core
+,
+only
+PSAs
+, or
+all security advisories
+Security advisories for third-party projects that are not part of Drupal core - this includes all modules, themes, and installation profiles that have been contributed by community members.
+Login History - Moderately critical - Information disclosure - SA-CONTRIB-2026-384
+Project machine name:
+login_history
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:None/A:User/CI:Some/II:None/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142519
+This module records user logins and provides a report of each user's login history.
+The module doesn't sufficiently check user access to the login history report, resulting in information disclosure of some sensitive information.
+This vulnerability is mitigated by the fact that an attacker must have a role with the permission
+View own login history
+.
+Read more
+about Login History - Moderately critical - Information disclosure - SA-CONTRIB-2026-384
+AI Content Translator - Moderately critical - Access bypass - SA-CONTRIB-2026-383
+Project machine name:
+ai_content_translator
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142517
+This module lets editors translate content with an AI service.
+The module doesn't sufficiently check access to the content it translates. The module can also change interface translations without the
+Translate interface text
+permission. Furthermore, a user with the
+Translate content with AI
+permission can start translations of content they are not allowed to view or translate. That content is sent to the configured AI service and the translation is saved on the site.
+Read more
+about AI Content Translator - Moderately critical - Access bypass - SA-CONTRIB-2026-383
+Commerce Checkout URL - Moderately critical - Information disclosure - SA-CONTRIB-2026-382
+Project machine name:
+commerce_checkout_url
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:None/CI:Some/II:None/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142436
+This module enables you to generate HMAC-protected links to commerce orders in the checkout process.
+The module doesn't sufficiently validate the access token used to authenticate access to the order, leading to disclosure of sensitive information.
+Read more
+about Commerce Checkout URL - Moderately critical - Information disclosure - SA-CONTRIB-2026-382
+Geofield Map - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-381
+Project machine name:
+geofield_map
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142435
+This module is an advanced Geofield mapping solution compatible with Geofield and Google Maps.
+The module does not correctly sanitize some data. As a result, a user who can create or edit content can store JavaScript that runs for every visitor who opens the marker, administrators included. This can lead to cross-site scripting (XSS).
+Read more
+about Geofield Map - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-381
+Simple password policy - Critical - Password request check bypass - SA-CONTRIB-2026-380
+Project machine name:
+simple_password_policy
+Date:
+2026-December-02
+Security risk:
+Critical
+15 ∕ 25 AC:Basic/A:None/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-142434
+This module enables you to set up a simple password policy.
+The module doesn't sufficiently check if a user has permission in every scenario to request a password.
+This vulnerability is mitigated by the fact that the website must have been configured to not allow a password request.
+Read more
+about Simple password policy - Critical - Password request check bypass - SA-CONTRIB-2026-380
+Access Filter - Critical - Access bypass - SA-CONTRIB-2026-379
+Project machine name:
+access_filter
+Date:
+2026-December-02
+Security risk:
+Critical
+16 ∕ 25 AC:Basic/A:None/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142433
+This module enables you to restrict access to pages.
+The module doesn't sufficiently restrict access when regular expressions are used leading to access bypass.
+Read more
+about Access Filter - Critical - Access bypass - SA-CONTRIB-2026-379
+Skribble Digital Signatur Integration - Moderately critical - Information disclosure - SA-CONTRIB-2026-378
+Project machine name:
+skribble
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+12 ∕ 25 AC:Complex/A:None/CI:Some/II:None/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142432
+This module enables you to request digital signatures for documents through the Skribble service. When the default setting for
+Use protected download links
+is enabled , the module sends Skribble a time-limited, HMAC-signed link to download the document.
+The module doesn't sufficiently validate the access token of these links.
+This vulnerability is mitigated by the fact that an attacker needs a valid protected download link to access the content.
+Read more
+about Skribble Digital Signatur Integration - Moderately critical - Information disclosure - SA-CONTRIB-2026-378
+Single directory component Embed - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-377
+Project machine name:
+sdc_embed
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142431
+SDC Embed adds a CKEditor 5 toolbar button for embedding Single Directory Components (SDC) from the active theme. These are embedded directly into rich-text content via JSON-formatted input.
+That JSON comes from the content author, but is passed to Drupal's component render element without sufficient validation, which can led to cross-site scripting (XSS).
+This vulnerability is mitigated by the fact that the attacker needs permission to use a text format that has the
+Embed Single Directory Components
+filter enabled.
+Read more
+about Single directory component Embed - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-377
+Redirect Bulk - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-376
+Project machine name:
+redirect_bulk
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142430
+The Redirect Bulk module allows administrators to create multiple URL redirects.
+The module does not properly escape node titles in autocomplete suggestions, which could allow an attacker to execute JavaScript in an administrator's browser when a matching node appears in the suggestions. This can lead to cross-site scripting (XSS).
+This vulnerability is mitigated by the fact that an attacker must have permission to create published content.
+Read more
+about Redirect Bulk - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-376
+Protected Download - Moderately critical - Information disclosure - SA-CONTRIB-2026-375
+Project machine name:
+protected_download
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:None/CI:Some/II:None/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142429
+This module enables you to grant access to specific files for a limited period of time to anonymous users.
+The module doesn't sufficiently validate the access token used to authenticate file downloads.
+Read more
+about Protected Download - Moderately critical - Information disclosure - SA-CONTRIB-2026-375
+ECA Expression Language - Moderately critical - Expression injection - SA-CONTRIB-2026-374
+Project machine name:
+eca_expression_language
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+10 ∕ 25 AC:Basic/A:User/CI:Some/II:None/E:Theoretical/TD:Default
+This module integrates the Symfony
+ExpressionLanguage
+component with the
+ECA
+module, providing a condition that evaluates an expression containing tokens.
+The module does not sufficiently sanitize token values used in expressions. An attacker able to control the value of such a token can alter how the condition is evaluated, bypassing the logic of the ECA model that relies on it.
+Read more
+about ECA Expression Language - Moderately critical - Expression injection - SA-CONTRIB-2026-374
+Direct Checkout by URL - Moderately critical - Improper input validation - SA-CONTRIB-2026-373
+Project machine name:
+direct_checkout_by_url
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:None/CI:None/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142427
+This module enables you to send customers directly to checkout with one or more products in their cart, using a URL that lists the products and their quantities.
+The module doesn't sufficiently validate the product quantities given in the URL. An attacker can use this to change the total of their own order, and complete checkout paying less than the store's price for the products.
+This vulnerability is mitigated by the fact that an attacker must have a role with the permission
+Use direct checkout
+.
+Read more
+about Direct Checkout by URL - Moderately critical - Improper input validation - SA-CONTRIB-2026-373
+Allowed Formats - Moderately critical - Access bypass - SA-CONTRIB-2026-372
+Project machine name:
+allowed_formats
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+12 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-142426
+This module allows site builders to hide the text format help and guidelines. In the past, the module also allowed site owners to restrict the text formats used by a text field (a feature that has since been moved to Drupal core).
+In certain conditions, the module allows regular editors to access text formats that were not allowed for a certain field, potentially leading to malicious content.
+This vulnerability is mitigated by the fact only sites which installed the module in previous versions are affacted. A fresh 3.x install is not vulnerable.
+Read more
+about Allowed Formats - Moderately critical - Access bypass - SA-CONTRIB-2026-372
+Commerce KBC Paypage - Critical - Unsupported - SA-CONTRIB-2026-371
+Project machine name:
+commerce_kbcpaypage
+Date:
+2026-December-02
+Security risk:
+Critical
+16 ∕ 25 AC:Complex/A:Admin/CI:All/II:All/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142425
+The Drupal Security Team is marking this project unsupported. There is a known security issue with the project that has not been fixed by the maintainer. If you would like to maintain this project, read the documentation on
+becoming the maintainer of a project that is unsupported for security reasons
+.
+Read more
+about Commerce KBC Paypage - Critical - Unsupported - SA-CONTRIB-2026-371
+Webhook Receiver - Critical - Access bypass - SA-CONTRIB-2026-370
+Project machine name:
+webhook_receiver
+Date:
+2026-December-02
+Security risk:
+Critical
+15 ∕ 25 AC:Complex/A:None/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142424
+This module provides a framework for receiving webhooks, protected by a secret token in the webhook URL.
+The module does not compare the token in constant time, so an attacker could potentially recover the token by measuring response times.
+Read more
+about Webhook Receiver - Critical - Access bypass - SA-CONTRIB-2026-370
+Translation Management Tool - Moderately critical - Access bypass - SA-CONTRIB-2026-369
+Project machine name:
+tmgmt
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+12 ∕ 25 AC:Basic/A:None/CI:None/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-142423
+This module provides a tool set for translating content from different sources.
+The module doesn't sufficiently check permissions, allowing an anonymous user to delete or abort translation job items that are in certain states.
+This vulnerability is mitigated by the fact that an attacker would need to know the job item ID and the job item must be in one of the affected statuses.
+Read more
+about Translation Management Tool - Moderately critical - Access bypass - SA-CONTRIB-2026-369
+Section Library - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-368
+Project machine name:
+section_library
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Default
+This module enables the creation of reusable section templates for the Drupal core Layout Builder module.
+The module doesn't sufficiently sanitize the template label when it is displayed.
+This vulnerability is mitigated by the fact that an attacker must have a role with the permission
+Add section library templates
+.
+Read more
+about Section Library - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-368
+Search and Replace Scanner - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-367
+Project machine name:
+scanner
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142421
+The Search and Replace Scanner module provides a way for content administrators to search for specific strings across all (enabled) content and, optionally, replace the strings with something else.
+The module doesn't sufficiently sanitize for cross-site scripting (XSS) in the return results.
+This vulnerability is mitigated by the fact that an attacker must have a role with the permission "Perform search only" with a content item that contains inappropriate HTML in the title.
+Read more
+about Search and Replace Scanner - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-367
+OpenID Connect Client - Moderately critical - Authentication bypass - SA-CONTRIB-2026-366
+Project machine name:
+oidc
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+The module enables authentication via the OpenID Connect (oAuth2) protocol.
+The module doesn't sufficiently restrict access to generate a password reset link. As a result, users may be able to reset their passwords and log in without using the authentication provider.
+Read more
+about OpenID Connect Client - Moderately critical - Authentication bypass - SA-CONTRIB-2026-366
+Monitoring Endpoint - Moderately critical - Information disclosure - SA-CONTRIB-2026-365
+Project machine name:
+monitoring_endpoint
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:None/A:None/CI:Some/II:None/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-142419
+This module provides a JSON endpoint that exposes the status of Monitoring module sensors to external monitoring tools. Access to the endpoint is protected by a secret key.
+The module doesn't sufficiently protect the endpoint when no key has been configured. This can allow anonymous users to retrieve the full sensor report. Depending on the enabled sensors, this can disclose information about the site's operational state, such as outstanding core and contributed updates, cron status, maintenance mode and debug settings, and failed login counts.
+Read more
+about Monitoring Endpoint - Moderately critical - Information disclosure - SA-CONTRIB-2026-365
+Two Factor Authentication - TFA / Passwordless Login - Moderately critical - Access bypass - SA-CONTRIB-2026-364
+Project machine name:
+miniorange_2fa
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:None/A:User/CI:Some/II:None/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142418
+This module provides additional authentication security for Drupal user accounts.
+The module has an access bypass vulnerability. This may allow an attacker to obtain the user's TOTP secret and bypass the second authentication factor.
+This is mitigated by the fact that the attacker must already know or be able to guess the victim's valid password.
+Read more
+about Two Factor Authentication - TFA / Passwordless Login - Moderately critical - Access bypass - SA-CONTRIB-2026-364
+ID4me - Moderately critical - Improper authentication - SA-CONTRIB-2026-363
+Project machine name:
+id4me
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Complex/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142417
+This module enables you to log into Drupal using an ID4me identity.
+The module doesn't sufficiently distinguish external identity identifiers when the database uses case- or accent-insensitive comparisons. This may allow an attacker to log in as another Drupal user.
+This vulnerability is mitigated by the fact that an attacker must control an accepted external identity whose issuer and subject compare equal to an existing account’s identifiers under the database collation.
+Read more
+about ID4me - Moderately critical - Improper authentication - SA-CONTRIB-2026-363
+File Download - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-362
+Project machine name:
+file_download
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142416
+The File Download module provides a custom field formatter that allows users to download file and image entities directly. It also provides an optional sub-module to count and display file downloads in Views (similar to how the core statistics module tracks content views).
+The module does not properly sanitize filenames, allowing stored cross-site scripting (XSS) attacks. An attacker with file upload permissions could upload a file with a malicious filename, which would then execute in the browser of any user viewing the field.
+Read more
+about File Download - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-362
+Entity Access by Role Field - Moderately critical - Access bypass - SA-CONTRIB-2026-361
+Project machine name:
+entity_access_by_role_field
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+12 ∕ 25 AC:Complex/A:User/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-142415
+The Entity Access by Role Field module allows restricting access to entities based on the roles of the user, using a dedicated
+Entity Access by Role
+field.
+The module doesn't sufficiently check authorization when the values of the role access field are changed. Every user who is allowed to edit an entity could remove or alter its role restrictions (or add restrictions that lock out other users), because changing the field values required no dedicated permission.
+Read more
+about Entity Access by Role Field - Moderately critical - Access bypass - SA-CONTRIB-2026-361
+DiBa Integration - Critical - Improper authentication - SA-CONTRIB-2026-360
+Project machine name:
+diba_integration
+Date:
+2026-December-02
+Security risk:
+Critical
+15 ∕ 25 AC:Basic/A:None/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-142414
+The DiBa Integration module provides integration with external authentication providers.
+Under certain circumstances, users configured for external authentication may be able to authenticate or recover access without going through the configured external identity provider.
+This issue affects only the the DiBa SAML and DiBa VUS sub-modules.
+Read more
+about DiBa Integration - Critical - Improper authentication - SA-CONTRIB-2026-360
+Database Export UI - Critical - Information disclosure - SA-CONTRIB-2026-359
+Project machine name:
+db_export_ui
+Date:
+2026-December-02
+Security risk:
+Critical
+15 ∕ 25 AC:Basic/A:None/CI:All/II:None/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142413
+This module provides an administrative form for exporting the site database as a compressed SQL dump.
+The module did not sufficiently restrict access to the generated database dump file, and its optional sanitization option did not remove all of the sensitive data it claimed to remove.
+This vulnerability is mitigated by the fact that an attacker needs to obtain the name of the generated export file, and that a site administrator must have already generated an export using the module.
+Read more
+about Database Export UI - Critical - Information disclosure - SA-CONTRIB-2026-359
+CSV Importer - Moderately critical - Cross-site request forgery - SA-CONTRIB-2026-358
+Project machine name:
+csv_importer
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:None/CI:None/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142412
+The CSV Importer module provides a powerful and flexible solution for importing data from CSV files into Drupal.
+The module does not sufficiently validate certain requests. This may allow an attacker to trick an authenticated user into performing unintended actions through a cross-site request forgery (CSRF) vulnerability.
+Read more
+about CSV Importer - Moderately critical - Cross-site request forgery - SA-CONTRIB-2026-358
+Coffee - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-357
+Project machine name:
+coffee
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:Admin/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142411
+The Coffee module helps you to navigate through the Drupal administration menus with a shortcut popup.
+The module doesn't sufficiently escape menu URLs when displaying them in the popup, which can lead to a cross-site scripting (XSS) vulnerability.
+This vulnerability is mitigated by the fact that an attacker must have a role with the permission
+Administer menus and menu links
+.
+Read more
+about Coffee - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-357
+CAS - Critical - Access bypass - SA-CONTRIB-2026-356
+Project machine name:
+cas
+Date:
+2026-December-02
+Security risk:
+Critical
+16 ∕ 25 AC:Basic/A:None/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142410
+This module provides single sign-on capability for your Drupal site by implementing the
+CAS protocol
+.
+The module doesn't sufficiently check the module settings when allowing user login and password reset via JSON user routes.
+Read more
+about CAS - Critical - Access bypass - SA-CONTRIB-2026-356
+CAS - Moderately critical - Access bypass - SA-CONTRIB-2026-355
+Project machine name:
+cas
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+11 ∕ 25 AC:Basic/A:User/CI:None/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142409
+This module enables authentication via a separate CAS (Central Authentication System) server.
+This module doesn't sufficiently prevent users from editing their Drupal password and/or email using API services like JSON:API.
+Read more
+about CAS - Moderately critical - Access bypass - SA-CONTRIB-2026-355
+CAS - Moderately critical - Improper authentication - SA-CONTRIB-2026-354
+Project machine name:
+cas
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+10 ∕ 25 AC:Basic/A:None/CI:None/II:None/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142408
+This module enables authentication via a separate Central Authentication System (CAS) server.
+The module doesn't sufficiently prevent a user from obtaining a password reset link for their CAS-associated account. This link allows the user to bypass the CAS server's authentication flow and establish a session directly.
+This vulnerability is mitigated by the fact that an attacker must have access to the target's email inbox.
+Read more
+about CAS - Moderately critical - Improper authentication - SA-CONTRIB-2026-354
+CKEditor 5 Premium Features - Moderately critical - Cross-site request forgery - SA-CONTRIB-2026-353
+Project machine name:
+ckeditor5_premium_features
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:None/CI:Some/II:Some/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-142407
+The CKEditor Premium Features module provides Drupal editor integration for the official CKEditor 5 Premium plugins. It includes an Import from Word sub-module as well as support for Drupal core media.
+The Import from Word feature is not protected against cross-site request forgery (CSRF). An attacker could trick a user who has permission to create media into creating malicious files without their knowledge.
+Read more
+about CKEditor 5 Premium Features - Moderately critical - Cross-site request forgery - SA-CONTRIB-2026-353
+CKEditor 5 Premium Features - Moderately critical - Cross-site request forgery - SA-CONTRIB-2026-352
+Project machine name:
+ckeditor5_premium_features
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Complex/A:None/CI:Some/II:Some/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-142406
+The CKEditor Premium Features module provides Drupal editor integration for the official CKEditor 5 Premium plugins.
+The module does not sufficiently validate a route leading to a cross-site request forgery (CSRF) vulnerability.
+Read more
+about CKEditor 5 Premium Features - Moderately critical - Cross-site request forgery - SA-CONTRIB-2026-352
+Media Directories - Moderately critical - Access bypass - SA-CONTRIB-2026-351
+Project machine name:
+media_directories
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-142405
+This module organizes media entities into a directory structure. It provides a media browser for selecting, uploading, and managing media.
+The media browser API doesn't sufficiently validate the values it saves on media items. A user who can create or edit media can make their media reference files and other content they don't have access to. This lets them access files they shouldn't be able to view, including private files that belong to other content on the site.
+Read more
+about Media Directories - Moderately critical - Access bypass - SA-CONTRIB-2026-351
+Media Directories - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-350
+Project machine name:
+media_directories
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-142404
+This module organizes media entities into a directory structure. It provides a media browser for selecting, uploading, and managing media.
+The media browser API doesn't sufficiently check access to text formats. A user who can edit media can save text in a text format they aren't allowed to use, which can lead to cross-site scripting wherever that field is displayed.
+Read more
+about Media Directories - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-350
+Media Directories - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-349
+Project machine name:
+media_directories
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-142403
+This module organizes media entities into a directory structure. It provides a media browser for selecting, uploading, and managing media.
+The Media Directories UI submodule doesn't sufficiently escape directory names in its directory tree. A user who can create or rename directories can inject markup. This can lead to a cross-site scripting (XSS) attack that runs for other users who open the directory tree, including administrators.
+Read more
+about Media Directories - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-349
+Media Directories - Moderately critical - Cross-site request forgery - SA-CONTRIB-2026-348
+Project machine name:
+media_directories
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:None/CI:None/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142402
+This module organizes media entities into a directory structure. It provides a media browser for selecting, uploading, and managing media.
+The module doesn't sufficiently protect several of its routes against cross-site request forgery (CSRF). An attacker could trick a user with the relevant permissions into performing actions without their knowledge.
+Read more
+about Media Directories - Moderately critical - Cross-site request forgery - SA-CONTRIB-2026-348
+SAML Authentication - Critical - Access bypass - SA-CONTRIB-2026-347
+Project machine name:
+samlauth
+Date:
+2026-December-02
+Security risk:
+Critical
+15 ∕ 25 AC:Complex/A:None/CI:Some/II:All/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-142401
+This module allows users to authenticate against a SAML Identity Provider to log in to your Drupal site.
+The module can link a remote identity to an existing Drupal account with the same email address through a database lookup. Some database collations ignore accents, so two different addresses can possibly match. An attacker can then log in as another user, including an administrator.
+This vulnerability is mitigated by the fact that:
+Read more
+about SAML Authentication - Critical - Access bypass - SA-CONTRIB-2026-347
+OpenID Connect / OAuth client - Critical - Access bypass - SA-CONTRIB-2026-346
+Project machine name:
+openid_connect
+Date:
+2026-December-02
+Security risk:
+Critical
+15 ∕ 25 AC:Complex/A:None/CI:Some/II:All/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-142400
+This module lets users log in to Drupal through an external OpenID Connect provider.
+The module can link a remote identity to an existing Drupal account with the same email address through a database lookup. Some database collations ignore accents, so two different addresses can possibly match. An attacker can then log in as another user, including an administrator.
+This vulnerability is mitigated by the fact that:
+Read more
+about OpenID Connect / OAuth client - Critical - Access bypass - SA-CONTRIB-2026-346
+OpenID Connect / OAuth client - Moderately critical - Improper authentication - SA-CONTRIB-2026-345
+Project machine name:
+openid_connect
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142399
+This module lets users log in to Drupal through an external OpenID Connect provider.
+The module does not consistently enforce password-reset restrictions for accounts connected to an external provider. Under certain circumstances, a user can obtain a one-time login link and authenticate without completing the external provider’s authentication process.
+This vulnerability is mitigated by the requirement that an attacker must have access to the target account’s email.
+Read more
+about OpenID Connect / OAuth client - Moderately critical - Improper authentication - SA-CONTRIB-2026-345
+Stripe API - Critical - Access bypass - SA-CONTRIB-2026-343
+Project machine name:
+stripe_api
+Date:
+2026-December-02
+Security risk:
+Critical
+15 ∕ 25 AC:Basic/A:None/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-142398
+This module provides an integration with the Stripe payment platform, including an endpoint for receiving Stripe webhook events and passing them on to other modules.
+The module doesn't sufficiently verify incoming webhook requests when no webhook signing secret is configured. An attacker could send forged webhook events that the site accepts as genuine Stripe events and passes on to every module that reacts to them. Depending on the modules installed, this could let an attacker receive orders, subscriptions, donations, or access to functionality without making a payment.
+Read more
+about Stripe API - Critical - Access bypass - SA-CONTRIB-2026-343
+Mail Safety - Critical - Cross-site scripting - SA-CONTRIB-2026-342
+Project machine name:
+mail_safety
+Date:
+2026-December-02
+Security risk:
+Critical
+15 ∕ 25 AC:Basic/A:None/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-142397
+This module enables you to test and debug outgoing emails and prevent mails from being send.
+In certain cases the module does not sufficiently sanitize emails which can lead to a cross-site scripting (XSS) vulnerability.
+This vulnerability is mitigated by the fact that in order for it to be exploitable, configuration option
+Send mail to dashboard
+must be enabled.
+Read more
+about Mail Safety - Critical - Cross-site scripting - SA-CONTRIB-2026-342
+Mail Safety - Critical - Cross-site scripting - SA-CONTRIB-2026-344
+Project machine name:
+mail_safety
+Date:
+2026-December-02
+Security risk:
+Critical
+15 ∕ 25 AC:Basic/A:None/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-142396
+This module enables you to test and debug outgoing emails and prevent mails from being send.
+In certain cases the module does not sufficiently sanitize emails, which can lead to a cross-site scripting (XSS) vulnerability.
+This vulnerability is mitigated by the fact that in order for it to be exploitable, the configuration option
+Send mail to dashboard
+must be enabled.
+Read more
+about Mail Safety - Critical - Cross-site scripting - SA-CONTRIB-2026-344
+Mail Safety - Critical - PHP object injection - SA-CONTRIB-2026-341
+Project machine name:
+mail_safety
+Date:
+2026-December-02
+Security risk:
+Critical
+16 ∕ 25 AC:Complex/A:Admin/CI:All/II:All/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142395
+This module enables you to test and debug outgoing emails, as well as prevent emails from being sent.
+In certain cases, the module doesn't securely pass data to PHP's
+unserialize()
+function, which could result in remote code execution (RCE) via PHP object injection.
+This vulnerability is mitigated by the fact that in order for it to be exploitable, a separate vulnerability must be present to allow an attacker to store malicious data.
+Read more
+about Mail Safety - Critical - PHP object injection - SA-CONTRIB-2026-341
+E-mail OTP Login - Critical - Improper authentication - SA-CONTRIB-2026-340
+Project machine name:
+email_otp_login
+Date:
+2026-December-02
+Security risk:
+Critical
+19 ∕ 25 AC:Basic/A:None/CI:Some/II:All/E:Proof/TD:All
+CVE IDs:
+CVE-2026-142163
+This module provides login via a one-time code sent by e-mail, as an alternative to password-based authentication.
+The module does not sufficiently restrict the number or rate of attempts to validate a one-time login code. An anonymous user who knows (or can guess) a victim's e-mail address can repeatedly submit login code guesses until one succeeds, allowing them to log in as that user, including an administrator.
+This vulnerability is mitigated by the fact that an attacker needs to know the victim's registered e-mail address.
+Read more
+about E-mail OTP Login - Critical - Improper authentication - SA-CONTRIB-2026-340
+Data field - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-339
+Project machine name:
+datafield
+Date:
+2026-November-11
+Security risk:
+Moderately critical
+12 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-126760
+This module provides a field type for storing structured data with multiple sub-fields, along with several widgets including a
+Search - autocomplete
+widget.
+The module’s autocomplete endpoint does not sufficiently escape stored field values before returning them as suggestion labels, which can allow cross-site scripting.
+This vulnerability is mitigated by the fact that the attacker must have permission to edit an entity carrying a Data Field field. The
+Search - autocomplete
+widget must also be configured on that field.
+Read more
+about Data field - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-339
+File Resumable Upload - Moderately critical - Improper authorization - SA-CONTRIB-2026-338
+Project machine name:
+file_resup
+Date:
+2026-November-11
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:None/CI:None/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-126747
+This module adds large file, multiple file, and resumable uploads to the File and Image field widgets.
+The module doesn't sufficiently check access to resumable upload forms. This allows an unauthenticated user to start uploads against forms they are not permitted to use, and to store partial upload data on the server.
+This vulnerability is mitigated by the fact that partial upload data is only attached to content through the normal entity form, which enforces its own access checks, and that stored partial upload data is not executable by the web server.
+Read more
+about File Resumable Upload - Moderately critical - Improper authorization - SA-CONTRIB-2026-338
+S3 File System CORS Upload - Moderately critical - Improper authorization - SA-CONTRIB-2026-337
+Project machine name:
+s3fs_cors
+Date:
+2026-November-11
+Security risk:
+Moderately critical
+11 ∕ 25 AC:Basic/A:User/CI:None/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-126746
+The S3 File System CORS Upload module lets users upload files straight from the browser to Amazon S3 (or an S3-compatible service), using a file widget on entity forms.
+The module doesn't sufficiently restrict the upload permission it gives the browser. A user who can upload through the widget can overwrite other files already stored in the bucket, including files they couldn't otherwise replace.
+This vulnerability is mitigated by the fact that an attacker must have access to a form that uses the S3 File System CORS Upload widget.
+Read more
+about S3 File System CORS Upload - Moderately critical - Improper authorization - SA-CONTRIB-2026-337
+Real Name - Moderately critical - Twig injection - SA-CONTRIB-2026-336
+Project machine name:
+realname
+Date:
+2026-November-11
+Security risk:
+Moderately critical
+10 ∕ 25 AC:Basic/A:User/CI:Some/II:None/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-126745
+This module enables you to display users by a configurable "real name" pattern built from tokens, instead of by their username.
+The module does not sufficiently sanitize user input used in name patterns.
+A user can place Twig syntax in their own profile data and have it evaluated when their name is displayed.
+This vulnerability is mitigated by the fact that the site must be configured with a real name pattern that includes user-supplied data, and the attacker must be able to edit that data on their own account.
+Read more
+about Real Name - Moderately critical - Twig injection - SA-CONTRIB-2026-336
+Layout Builder iFrame Modal - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-335
+Project machine name:
+layout_builder_iframe_modal
+Date:
+2026-November-11
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Complex/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-126744
+This module renders Layout Builder forms inside an iframe in a modal dialog, using the admin theme.
+The module provides its own Ajax command to open the iframe dialog. This command does not sanitize the dialog options the same way Drupal core does since
+SA-CORE-2026-001
+, which can lead to a cross-site scripting (XSS) vulnerability.
+This vulnerability is mitigated by the fact that an attacker must be able to control the Ajax response, or be able to add markup with specific attributes to a page.
+Read more
+about Layout Builder iFrame Modal - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-335

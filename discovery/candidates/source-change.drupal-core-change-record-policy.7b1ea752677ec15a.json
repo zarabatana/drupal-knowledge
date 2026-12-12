@@ -1,0 +1,60 @@
+{
+  "affected_knowledge_ids": [],
+  "can_promote_to_knowledge": false,
+  "change_summary": {
+    "added_line_count": 1,
+    "added_sample": [
+      "A change record, or change notice, is the official record of the release branch and release version when a change occurred to Drupal core API."
+    ],
+    "changed_region_count": 1,
+    "current_bytes": 2799,
+    "current_line_count": 44,
+    "deterministic": true,
+    "first_changed_line": 2,
+    "method": "normalized_line_diff",
+    "previous_bytes": 2795,
+    "previous_line_count": 44,
+    "removed_line_count": 1,
+    "removed_sample": [
+      "A change record, or change notice, is the official record of the release branch and release version when a change occurred to Drupal core."
+    ]
+  },
+  "current_hash": "sha256:1b4f5d26d56f48c75f522e2643c9f85f67ba10ee10cdfaae99f1a407999c17dc",
+  "discovered_at": "2026-12-08T18:33:46Z",
+  "engine_version": "0.1",
+  "id": "source-change.drupal-core-change-record-policy.7b1ea752677ec15a",
+  "is_knowledge_proposal": false,
+  "kind": "version-change-source-change",
+  "previous_hash": "sha256:c205ef0431be72f5d5564b6383fbd6fc46793aebdc8268741bd666d99bf79152",
+  "provenance": {
+    "acquired_at": "2026-12-08T18:33:46Z",
+    "acquired_by": {
+      "name": "drupal-knowledge-acquisition-engine",
+      "version": "0.1"
+    },
+    "acquisition_channel": "external_authoritative_source",
+    "canonical_url": "https://www.drupal.org/about/core/policies/core-change-policies/change-records",
+    "category": "change-records",
+    "content_length": 2799,
+    "content_type": "text/html; charset=utf-8",
+    "content_window": {
+      "end": "Related Content",
+      "start": "This policy explains when to add a change record to an issue."
+    },
+    "etag": "\"1796754834-1\"",
+    "fetch_url": "https://www.drupal.org/about/core/policies/core-change-policies/change-records",
+    "http_status": 200,
+    "last_modified": "Tue, 08 Dec 2026 18:33:54 GMT",
+    "normalization": "auto",
+    "trust": "authoritative"
+  },
+  "review": null,
+  "review_required": true,
+  "review_state": "pending_review",
+  "run_id": "run.20261208T183346.9049e101",
+  "source_id": "drupal-core-change-record-policy",
+  "source_url": "https://www.drupal.org/about/core/policies/core-change-policies/change-records",
+  "status": "review_required",
+  "summary": "Registered source content changed. A human review must decide whether trusted Drupal knowledge is affected.",
+  "trust": "authoritative"
+}

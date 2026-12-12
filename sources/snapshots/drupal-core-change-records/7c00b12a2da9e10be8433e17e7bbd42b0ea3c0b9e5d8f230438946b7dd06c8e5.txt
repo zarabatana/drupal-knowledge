@@ -1,0 +1,153 @@
+Introduced in branch/version
+Notice created
+Change
+11.5.x / 11.5.0
+09-Dec-2026
+DeprecatedServicePropertyTrait now supports deprecating service properties in contributed modules
+12.1.x / 12.1.0
+08-Dec-2026
+Functional tests no longer boot a container prior to ::setUp()
+12.0.x / 12.0.0
+07-Dec-2026
+Field's FieldConfigInterface extends Core's FieldConfigInterface
+12.1.x / 12.1.0
+05-Dec-2026
+\Drupal\Tests\SchemaCheckTestTrait::assertConfigSchema() has a new argument to validate using constraints
+12.1.x / 12.1.0
+04-Dec-2026
+PostgreSQL connections can now be configured to use SSL/TLS
+12.1.x / 12.1.0
+02-Dec-2026
+Additional optional parameter added to ThemeInstaller::install()
+12.1.x / 12.1.0
+02-Dec-2026
+Browser tests no longer visit the front page during setup
+12.0.x / 12.0.0
+02-Dec-2026
+Drupal core uses ESLint 10 and eslint-plugin-import-x
+12.1.x / 12.1.0
+30-Nov-2026
+The dr console application accepts a kernel.class context value
+12.1.x / 12.1.0
+29-Nov-2026
+New core CSS library for hiding empty containers
+12.1.x / 12.1.0
+29-Nov-2026
+UniquePathAlias constraint and validator moved to the path_alias module
+12.1.x / 12.1.0
+29-Nov-2026
+Recipes can include recipes shipped by modules
+11.5.x / 11.5.0
+27-Nov-2026
+Drupal core provides a shared font library
+11.5.x / 11.5.0
+27-Nov-2026
+Route lookups with query strings and no results are no longer cached
+11.6.x / 11.6.0
+27-Nov-2026
+The typed data prototype cache is keyed by the definition object, writing an array to TypedDataManager::$prototypes is deprecated, and TypedDataManager no longer uses DependencySerializationTrait
+12.0.x / 12.0.0
+26-Nov-2026
+CKEditor 5 version 49: styling changes and known regressions
+12.1.x / 12.1.0
+26-Nov-2026
+TransactionExplicitCommitNotAllowedException is deprecated
+12.1.x / 12.1.0
+26-Nov-2026
+New exceptions for contributed database drivers
+12.1.x / 12.1.0
+26-Nov-2026
+Database exception messages use a new format and carry additional SQL information
+12.1.x / 12.1.0
+24-Nov-2026
+New html_fragment, html_document and regex config schema data types, with Html and ValidRegex constraints
+12.0.x / 12.0.0
+24-Nov-2026
+ParamConversionEnhancer exception subscriber priority changed from 75 to 250
+12.1.x / 12.1.0
+16-Nov-2026
+Passing anything other than an object to JsonSchemaProviderSerializerInterface::getJsonSchema() is deprecated
+12.0.x / 12.0.0
+13-Nov-2026
+Native void return types added to methods previously documented with @return void
+12.0.x / 12.0.0
+13-Nov-2026
+CacheTagsInvalidator now receives invalidators and cache bins as tagged iterators
+11.5.x / 11.5.0
+12-Nov-2026
+There is a new TasksInterface for profiles and hook_install_tasks and hook_install_tasks_alter are deprecated
+11.5.x / 11.5.0
+11-Nov-2026
+DateTimePlus::prepareFormat() is deprecated
+12.0.x / 12.0.0
+04-Nov-2026
+Constructor property promotion across Drupal core
+11.5.x / 11.5.0
+03-Nov-2026
+System library definitions have been changed for custom weight removal
+12.0.x / 12.0.0
+03-Nov-2026
+jangregor/phpstan-prophecy was added as a dev-dependency
+12.0.x / 12.0.0
+03-Nov-2026
+PHPStan is bumped to level 3
+12.0.x / 12.0.0
+30-Oct-2026
+PHPStan rule tests use the latest version of the package
+12.1.x / 12.1.0
+29-Oct-2026
+New finder class for discovering recipes on the file system
+12.0.x / 12.0.0
+28-Oct-2026
+New template added for Inline Form Errors summary
+12.1.x / 12.1.0
+27-Oct-2026
+Limited length in primary and unique keys is forbidden
+12.0.x / 12.0.0
+26-Oct-2026
+StatementPrefetchIterator is deprecated
+12.1.x / 12.1.0
+26-Oct-2026
+hook_system_info_alter has been deprecated
+12.1.x / 12.1.0
+23-Oct-2026
+#file_value_callbacks now enforce TrustedCallbackInterface protections
+10.6.x, 11.3.x / 10.6.0, 11.3.20, 11.4.11
+20-Oct-2026
+Assertions options usage is deprecated
+11.6.x / 11.6.0
+16-Oct-2026
+Form structure of bundle entity delete forms has changed
+11.6.x / 11.6.0
+16-Oct-2026
+New generic BundleEntityDeleteForm class
+11.6.x / 11.6.0
+16-Oct-2026
+form_select_options() and form_get_options() have been deprecated
+12.0.x / 12.0.0
+15-Oct-2026
+robots.txt does not block search pages with query parameters anymore
+12.1.x / 12.1.0
+14-Oct-2026
+getModulesToUninstall() and getThemesToUninstall() added to the installer interfaces
+11.5.x / 11.5.0
+12-Oct-2026
+The .profile file extension has been deprecated
+12.1.x / 12.1.0
+10-Oct-2026
+Extension list command available for the `dr` CLI application
+11.5.x / 11.5.0
+08-Oct-2026
+Database queries can no longer be serialized
+11.5.x / 11.5.0
+06-Oct-2026
+Kernel tests can share the test environment
+12.1.x / 12.1.0
+05-Oct-2026
+Media::getRequestTime() has been deprecated
+11.5.x / 11.5.0
+04-Oct-2026
+TrustedCallbackInterface::TRIGGER_SILENCED_DEPRECATION is deprecated and no longer triggers a deprecation
+12.0.x / 12.0.0-beta2
+03-Oct-2026
+Navigation top bar feature flag removed from core
