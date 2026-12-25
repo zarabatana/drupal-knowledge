@@ -1,0 +1,68 @@
+{
+  "affected_knowledge_ids": [],
+  "can_promote_to_knowledge": false,
+  "change_summary": {
+    "added_line_count": 16,
+    "added_sample": [
+      "11.5.x / 11.5.0",
+      "09-Dec-2026",
+      "DeprecatedServicePropertyTrait now supports deprecating service properties in contributed modules",
+      "12.1.x / 12.1.0",
+      "08-Dec-2026"
+    ],
+    "changed_region_count": 3,
+    "current_bytes": 4791,
+    "current_line_count": 153,
+    "deterministic": true,
+    "first_changed_line": 4,
+    "method": "normalized_line_diff",
+    "previous_bytes": 4742,
+    "previous_line_count": 153,
+    "removed_line_count": 16,
+    "removed_sample": [
+      "12.x / 12.1.0",
+      "11.x / 11.6.0",
+      "01-Oct-2026",
+      "New strnatcasecmp function in Drupal\\Core\\Utility\\NaturalSort",
+      "11.4.x / 11.4.9"
+    ]
+  },
+  "current_hash": "sha256:7c00b12a2da9e10be8433e17e7bbd42b0ea3c0b9e5d8f230438946b7dd06c8e5",
+  "discovered_at": "2026-12-10T22:51:46Z",
+  "engine_version": "0.1",
+  "id": "source-change.drupal-core-change-records.ed68e928f2c86aa2",
+  "is_knowledge_proposal": false,
+  "kind": "release-source-change",
+  "previous_hash": "sha256:1716c92d6ab42381eb1ad90b90ec73fc629b7e2738e0354acb2391018850872f",
+  "provenance": {
+    "acquired_at": "2026-12-10T22:51:46Z",
+    "acquired_by": {
+      "name": "drupal-knowledge-acquisition-engine",
+      "version": "0.1"
+    },
+    "acquisition_channel": "external_authoritative_source",
+    "canonical_url": "https://www.drupal.org/list-changes/drupal",
+    "category": "change-records",
+    "content_length": 4791,
+    "content_type": "text/html; charset=utf-8",
+    "content_window": {
+      "end": "Pages",
+      "start": "Introduced in branch/version"
+    },
+    "etag": "\"1796943107-1\"",
+    "fetch_url": "https://www.drupal.org/list-changes/drupal",
+    "http_status": 200,
+    "last_modified": "Thu, 10 Dec 2026 22:51:47 GMT",
+    "normalization": "auto",
+    "trust": "authoritative"
+  },
+  "review": null,
+  "review_required": true,
+  "review_state": "pending_review",
+  "run_id": "run.20261210T225146.6fb4b32f",
+  "source_id": "drupal-core-change-records",
+  "source_url": "https://www.drupal.org/list-changes/drupal",
+  "status": "review_required",
+  "summary": "Registered source content changed. A human review must decide whether trusted Drupal knowledge is affected.",
+  "trust": "authoritative"
+}

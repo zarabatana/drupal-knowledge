@@ -1,0 +1,62 @@
+{
+  "affected_knowledge_ids": [],
+  "can_promote_to_knowledge": false,
+  "change_summary": {
+    "added_line_count": 6,
+    "added_sample": [
+      "CVE IDs:",
+      "CVE-2026-142428",
+      "CVE IDs:",
+      "CVE-2026-142422",
+      "CVE IDs:"
+    ],
+    "changed_region_count": 3,
+    "current_bytes": 38673,
+    "current_line_count": 775,
+    "deterministic": true,
+    "first_changed_line": 173,
+    "method": "normalized_line_diff",
+    "previous_bytes": 38598,
+    "previous_line_count": 769,
+    "removed_line_count": 0,
+    "removed_sample": []
+  },
+  "current_hash": "sha256:3368d8b9a5608a7eb48fc4ba4985d00e49806d9bf8cb14873b29e7826d29bafd",
+  "discovered_at": "2026-12-05T20:33:07Z",
+  "engine_version": "0.1",
+  "id": "source-change.drupal-security-contrib.d0ae82413a90e68f",
+  "is_knowledge_proposal": false,
+  "kind": "security-source-change",
+  "previous_hash": "sha256:43114fd40c39ed5b8983d9f24776618b507bdfc8e2083cb01b1203cf692f45b2",
+  "provenance": {
+    "acquired_at": "2026-12-05T20:33:07Z",
+    "acquired_by": {
+      "name": "drupal-knowledge-acquisition-engine",
+      "version": "0.1"
+    },
+    "acquisition_channel": "external_authoritative_source",
+    "canonical_url": "https://www.drupal.org/security/contrib",
+    "category": "security",
+    "content_length": 38673,
+    "content_type": "text/html; charset=utf-8",
+    "content_window": {
+      "end": "Pages",
+      "start": "Security advisories for contributed projects"
+    },
+    "etag": "\"1796502711-1\"",
+    "fetch_url": "https://www.drupal.org/security/contrib",
+    "http_status": 200,
+    "last_modified": "Sat, 05 Dec 2026 20:31:51 GMT",
+    "normalization": "auto",
+    "trust": "authoritative"
+  },
+  "review": null,
+  "review_required": true,
+  "review_state": "pending_review",
+  "run_id": "run.20261205T203307.65ec7f50",
+  "source_id": "drupal-security-contrib",
+  "source_url": "https://www.drupal.org/security/contrib",
+  "status": "review_required",
+  "summary": "Registered source content changed. A human review must decide whether trusted Drupal knowledge is affected.",
+  "trust": "authoritative"
+}

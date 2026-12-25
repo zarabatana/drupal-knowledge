@@ -1,0 +1,60 @@
+{
+  "affected_knowledge_ids": [],
+  "can_promote_to_knowledge": false,
+  "change_summary": {
+    "added_line_count": 3,
+    "added_sample": [
+      "Sites should check their logs for any secret data that may have been exposed, and if so, consider",
+      "rotating any secrets or API keys that are stored in site content or configuration",
+      "."
+    ],
+    "changed_region_count": 1,
+    "current_bytes": 37786,
+    "current_line_count": 766,
+    "deterministic": true,
+    "first_changed_line": 52,
+    "method": "normalized_line_diff",
+    "previous_bytes": 37604,
+    "previous_line_count": 763,
+    "removed_line_count": 0,
+    "removed_sample": []
+  },
+  "current_hash": "sha256:29921b1b47bea64e847f927fe686934a54cd117168a6382b06093d068b8f8eca",
+  "discovered_at": "2026-12-17T22:08:15Z",
+  "engine_version": "0.1",
+  "id": "source-change.drupal-security-contrib.9eebc3270d94a0ef",
+  "is_knowledge_proposal": false,
+  "kind": "security-source-change",
+  "previous_hash": "sha256:b0e8ac3f2c58d7ca028ffb3a487ba2c415d5614ec0fce90eb8939682014767d3",
+  "provenance": {
+    "acquired_at": "2026-12-17T22:08:15Z",
+    "acquired_by": {
+      "name": "drupal-knowledge-acquisition-engine",
+      "version": "0.1"
+    },
+    "acquisition_channel": "external_authoritative_source",
+    "canonical_url": "https://www.drupal.org/security/contrib",
+    "category": "security",
+    "content_length": 37786,
+    "content_type": "text/html; charset=utf-8",
+    "content_window": {
+      "end": "Pages",
+      "start": "Security advisories for contributed projects"
+    },
+    "etag": "\"1797545298-1\"",
+    "fetch_url": "https://www.drupal.org/security/contrib",
+    "http_status": 200,
+    "last_modified": "Thu, 17 Dec 2026 22:08:18 GMT",
+    "normalization": "auto",
+    "trust": "authoritative"
+  },
+  "review": null,
+  "review_required": true,
+  "review_state": "pending_review",
+  "run_id": "run.20261217T220815.5d79464a",
+  "source_id": "drupal-security-contrib",
+  "source_url": "https://www.drupal.org/security/contrib",
+  "status": "review_required",
+  "summary": "Registered source content changed. A human review must decide whether trusted Drupal knowledge is affected.",
+  "trust": "authoritative"
+}
