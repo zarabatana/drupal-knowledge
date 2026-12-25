@@ -1,0 +1,68 @@
+{
+  "affected_knowledge_ids": [],
+  "can_promote_to_knowledge": false,
+  "change_summary": {
+    "added_line_count": 27,
+    "added_sample": [
+      "Documentation for Batch API.",
+      "Documentation for Block API.",
+      "Documentation for Cache API.",
+      "Configuration API documentation.",
+      "Documentation for the Database API."
+    ],
+    "changed_region_count": 24,
+    "current_bytes": 7287,
+    "current_line_count": 244,
+    "deterministic": true,
+    "first_changed_line": 22,
+    "method": "normalized_line_diff",
+    "previous_bytes": 7577,
+    "previous_line_count": 244,
+    "removed_line_count": 27,
+    "removed_sample": [
+      "Documentation for Batch API in Drupal 8.",
+      "Documentation for Block API in Drupal 8.",
+      "Documentation for Cache API in Drupal 8.",
+      "Configuration API in Drupal 8.",
+      "Documentation for the Database API in Drupal 8."
+    ]
+  },
+  "current_hash": "sha256:78a2f8defd48c2ea921d1fe33d85f098896d668a39c89fa687a1dcf171bdd5cc",
+  "discovered_at": "2026-12-08T18:33:46Z",
+  "engine_version": "0.1",
+  "id": "source-change.drupal-apis-guide.956199b3ad295956",
+  "is_knowledge_proposal": false,
+  "kind": "source-change",
+  "previous_hash": "sha256:0cefdc03b63061909b167d0282c67e5c0a62944145444a038b8730380e4fa758",
+  "provenance": {
+    "acquired_at": "2026-12-08T18:33:46Z",
+    "acquired_by": {
+      "name": "drupal-knowledge-acquisition-engine",
+      "version": "0.1"
+    },
+    "acquisition_channel": "external_authoritative_source",
+    "canonical_url": "https://www.drupal.org/docs/develop/drupal-apis",
+    "category": "developer-documentation",
+    "content_length": 7287,
+    "content_type": "text/html; charset=utf-8",
+    "content_window": {
+      "end": "Related Content",
+      "start": "Each version of Drupal introduces new APIs and keeps only some of the previous major versions’ APIs."
+    },
+    "etag": "\"1796754832-1\"",
+    "fetch_url": "https://www.drupal.org/docs/develop/drupal-apis",
+    "http_status": 200,
+    "last_modified": "Tue, 08 Dec 2026 18:33:52 GMT",
+    "normalization": "auto",
+    "trust": "authoritative"
+  },
+  "review": null,
+  "review_required": true,
+  "review_state": "pending_review",
+  "run_id": "run.20261208T183346.9049e101",
+  "source_id": "drupal-apis-guide",
+  "source_url": "https://www.drupal.org/docs/develop/drupal-apis",
+  "status": "review_required",
+  "summary": "Registered source content changed. A human review must decide whether trusted Drupal knowledge is affected.",
+  "trust": "authoritative"
+}

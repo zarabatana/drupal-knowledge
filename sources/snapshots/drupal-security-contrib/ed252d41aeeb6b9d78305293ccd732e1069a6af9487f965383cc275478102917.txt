@@ -1,0 +1,763 @@
+Security advisories for contributed projects
+Show advisories for
+only Drupal core
+,
+only
+PSAs
+, or
+all security advisories
+Security advisories for third-party projects that are not part of Drupal core - this includes all modules, themes, and installation profiles that have been contributed by community members.
+Webform - Moderately critical - Access bypass - SA-CONTRIB-2026-0415
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+12 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-148988
+The Webform module enables site builders to create forms and collect submissions.
+The module does not consistently enforce access for webform submissions exposed through JSON:API. A user who can view their own submission may access administrative submission information that is hidden in the normal interface.
+On sites that enable JSON:API write operations, these administrative submission fields may also be changed without the corresponding permissions.
+The issue requires the JSON:API module to be enabled.
+Read more
+about Webform - Moderately critical - Access bypass - SA-CONTRIB-2026-0415
+Webform - Less critical - Access bypass - SA-CONTRIB-2026-0414
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Less critical
+8 ∕ 25 AC:Basic/A:Admin/CI:None/II:Some/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-148987
+The Webform module enables site builders to create forms and collect submissions.
+When secure-token update or delete access is enabled, a user with read-only access to submission results may receive links that permit updating or deleting submissions without the corresponding permission.
+This vulnerability is mitigated by the fact that an attacker must be able to view submissions, and the affected webform must have secure-token update or delete access enabled.
+Read more
+about Webform - Less critical - Access bypass - SA-CONTRIB-2026-0414
+Webform - Moderately critical - Access bypass - SA-CONTRIB-2026-0413
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+11 ∕ 25 AC:Basic/A:User/CI:None/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-148986
+The Webform module enables site builders to create forms and collect submissions. The forms can be reached at dedicated URLs.
+The module does not sufficiently validate the URL of a webform when it is saved. A user who can create or edit a webform may be able to display it at a URL that is already in use. This can enable content spoofing or phishing at a trusted URL.
+This vulnerability is mitigated by the fact that an attacker must be able to create or edit a webform.
+Read more
+about Webform - Moderately critical - Access bypass - SA-CONTRIB-2026-0413
+Webform - Moderately critical - Server-side request forgery - SA-CONTRIB-2026-0412
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+12 ∕ 25 AC:Basic/A:None/CI:Some/II:None/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-148985
+The Webform module enables site builders to create forms and collect submissions. The Webform Attachments sub-module allows site owners to collect and download attachments from form submissions.
+Under certain configurations, a user who can submit a form can cause the site to request an unintended destination and serve the response in the attachment.
+This issue is mitigated by the fact that the Webform Attachment sub-module must be enabled.
+Read more
+about Webform - Moderately critical - Server-side request forgery - SA-CONTRIB-2026-0412
+Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0411
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-148984
+The Webform module enables site builders to create forms and collect submissions. The Webform Attachments sub-module allows site owners to collect and download attachments from form submissions.
+The module does not sufficiently restrict how certain generated attachments are served, resulting in a cross-site scripting vulnerability. A user who can create or edit a webform can embed a script in an attachment, which will be executed when a user with access to the form's submissions opens the attachment.
+Read more
+about Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0411
+Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0410
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+12 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-148983
+The Webform module enables site builders to create forms and collect submissions. The Webform Options Limit sub-module allows site owners to limit submissions for each option, and to cofigure messages relating to those limits.
+The Options Limit sub-module does not sufficiently sanitize configurable messages before displaying them, leading to the potential for a stored cross-site scripting (XSS) vulnerability.
+This vulnerability is mitigated by the fact that an attacker must have permission to create or edit a webform, and the Options Limit sub-module must be enabled.
+Read more
+about Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0410
+Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0409
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-148982
+The Webform module enables site builders to create forms and collect submissions.
+The module does not sufficiently restrict custom properties on certain sub-elements. A user who can create and edit their own webforms can add JavaScript that runs when other users view an affected webform.
+Custom integrations that extend the
+WebformMultiple
+element may also be affected if they rely on inaccessible child fields or server-only values. Sites using such integrations should review them.
+Read more
+about Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0409
+Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0408
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-148981
+The Webform module enables site builders to create forms and collect submissions.
+The module does not sufficiently restrict editing of specific element attributes. A user who can create or edit a webform can add attributes to that element, which can then execute JavaScript when another user views the form.
+This vulnerability is mitigated by the fact that an attacker must have permission to create or edit a webform.
+Read more
+about Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0408
+Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0407
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+12 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-148980
+The Webform module enables site builders to create forms and collect submissions. The Webform Cards submodule provides the a Card element to support multistep client-side forms.
+The module does not sufficiently validate the HTML tag used for a card title. A user who can create or edit a webform can save a value that causes a stored cross-site scripting (XSS) vulnerability when visitors or administrators view the affected form.
+Read more
+about Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0407
+Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0406
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-148979
+The Webform module enables site builders to create forms and collect submissions. Configurable messages can be shown to users with a previous submission or pending draft.
+The configurable messages can include unsafe HTML, which can lead to a stored cross-site scripting (XSS) vulnerability. A user who can edit their own webform may cause script execution in the browser of someone who opens that form.
+Read more
+about Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0406
+Webform - Moderately critical - Cross site scripting - SA-CONTRIB-2026-0405
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-148978
+The Webform module enables site builders to create forms and collect submissions, including the ability to export results as an HTML-formatted table.
+The HTML Table results export does not sufficiently escape a form title when rendering the export as an HTML document. A user who can edit a webform title may be able to execute JavaScript in the browser of another user who views that form's inline results export.
+Read more
+about Webform - Moderately critical - Cross site scripting - SA-CONTRIB-2026-0405
+Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0404
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-148977
+The Webform module allows site builders to create forms and collect submissions.
+The module does not sufficiently restrict custom attributes on form elements, which can lead to a stored cross-site scripting (XSS) vulnerability. A user who can edit a webform may add attributes that execute JavaScript when another person views that webform.
+This vulnerability is mitigated by the fact that an attacker must have permission to create or edit a webform.
+Read more
+about Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0404
+Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0403
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-148976
+The Webform module enables site builders to create forms and collect submissions.
+The Settings handler does not sufficiently restrict parts of the custom configuration form. A user who can create or edit a webform can change settings that affect its submission form. This could allow stored cross-site scripting in the browsers of visitors, including administrators.
+This vulnerability is mitigated by the fact that an attacker must have permission to create or edit a webform.
+Read more
+about Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0403
+Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0402
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:None/CI:Some/II:Some/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-148975
+The Webform module enables site builders to create forms and collect submissions.
+When an autocomplete element is configured to suggest values from existing submissions, the results are not properly sanitized. A user who can submit the form could cause JavaScript to run when another user uses that autocomplete field, leading to a stored cross-site scripting (XSS) vulnerability.
+This vulnerability is mitigated by the fact that the autocomplete element must be configured to include previously submitted values as options.
+Read more
+about Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0402
+Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0401
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-148974
+The Webform module enables site builders to create forms and collect submissions.
+The module does not consistently limit the text formats used by rich-text elements. A user who can configure a Webform or edit Webform content may cause content to be rendered with a text format they do not have permission to use. This can result in cross-site scripting when another user views the element.
+This vulnerability is mitigated by the fact that an attacker must have permission to create or edit a webform or webform content.
+Read more
+about Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0401
+Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0400
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-148973
+The Webform module enables site builders to create forms and collect submissions.
+The module does not sufficiently validate a setting used for an element title. A user who can create or edit a webform can store a value that results in cross-site scripting when other users view the form.
+This vulnerability is mitigated by the fact that an attacker must have permission to create or edit a webform.
+Read more
+about Webform - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-0400
+Webform - Moderately critical - Server-side template injection - SA-CONTRIB-2026-0399
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+12 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-148972
+The Webform module enables site builders to create forms and collect submissions. The Webform Attachment sub-module makes it possible for submissions to include generated or uploaded files.
+In certain attachment configurations, a user who can create and edit their own webforms can use a template feature reserved for more privileged users, leading to server-site template injection (SSTI). Depending on the site configuration and enabled modules, this may lead to information disclosure, stored cross-site scripting, or remote code execution.
+Read more
+about Webform - Moderately critical - Server-side template injection - SA-CONTRIB-2026-0399
+Webform - Critical - Access bypass - SA-CONTRIB-2026-0398
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Critical
+15 ∕ 25 AC:Complex/A:User/CI:All/II:All/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-148971
+The Webform module enables site builders to create forms and collect submissions.
+In certain configurations, a user who can edit a webform can change advanced options on an existing Remote Post handler. This can cause submissions to be sent to an unintended destination and may allow data to be written to a file on the server.
+This vulnerability is mitigated by the fact that a Remote Post handler must already be configured on a webform, and the attacker must have permission to edit that webform.
+Read more
+about Webform - Critical - Access bypass - SA-CONTRIB-2026-0398
+Webform - Critical - Server-side template injection - SA-CONTRIB-2026-0397
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Critical
+15 ∕ 25 AC:Basic/A:None/CI:Some/II:Some/E:Proof/TD:Uncommon
+CVE IDs:
+CVE-2026-148970
+This is a followup to
+SA-CONTRIB-2026-175
+.
+The Webform module enables site builders to create forms and collect submissions.
+Read more
+about Webform - Critical - Server-side template injection - SA-CONTRIB-2026-0397
+Webform - Critical - Cross-site scripting - SA-CONTRIB-2026-0396
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Critical
+16 ∕ 25 AC:Basic/A:None/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-148969
+The Webform module enables site builders to create forms and collect submissions.
+In certain Webform configurations, crafted link values are not sufficiently filtered, leading to a reflected cross-site scripting vulnerability. An attacker could craft a link that tricks a user into executing JavaScript in their browser or redirecting them to an external phishing site.
+Read more
+about Webform - Critical - Cross-site scripting - SA-CONTRIB-2026-0396
+Webform - Critical - Cross-site scripting - SA-CONTRIB-2026-0395
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Critical
+18 ∕ 25 AC:None/A:None/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-148968
+The Webform module enables site builders to create forms and collect submissions.
+The module does not sufficiently validate input when a form element is prepopulated. As a result, an anonymous visitor can submit content that bypasses restrictions. This content can execute as stored cross-site scripting when a privileged user views the submission.
+Read more
+about Webform - Critical - Cross-site scripting - SA-CONTRIB-2026-0395
+Webform - Critical - Path traversal - SA-CONTRIB-2026-0394
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Critical
+17 ∕ 25 AC:Basic/A:User/CI:All/II:All/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-148967
+The Webform module enables site builders to create forms and collect submissions. The Webform Attachments sub-module allows site owners to collect and download attachments from form submissions.
+The module does not sufficiently validate some file attachment elements when exporting results. A user who can manage a webform and export its results may be able to include files from the server in that export. Depending on the files included, confidential site information may be disclosed.
+Read more
+about Webform - Critical - Path traversal - SA-CONTRIB-2026-0394
+Webform - Critical - Remote code execution - SA-CONTRIB-2026-0393
+Project machine name:
+webform
+Date:
+2026-December-09
+Security risk:
+Critical
+18 ∕ 25 AC:Basic/A:User/CI:All/II:All/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-148966
+The Webform module lets site builders create forms and collect submissions.
+The module does not sufficiently restrict element properties supplied through use of a
+custom composite
+element type. An authenticated user who can create and edit their own webforms could use this to execute arbitrary code.
+This vulnerability is mitigated by the fact that the attacker must have permission to create or edit webforms.
+Read more
+about Webform - Critical - Remote code execution - SA-CONTRIB-2026-0393
+Publish Content - Moderately critical - Access bypass - SA-CONTRIB-2026-0392
+Project machine name:
+publishcontent
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+12 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-148965
+This module lets you grant roles the ability to publish or unpublish content, per content type, without the
+Administer content
+permission.
+The module doesn't sufficiently check access when changing the publication status of a specific translation.
+This vulnerability is mitigated by the fact that the site must have multiple languages with translatable content, and an attacker must have one of the module's publish or unpublish permissions.
+Read more
+about Publish Content - Moderately critical - Access bypass - SA-CONTRIB-2026-0392
+Entity Print - Moderately critical - Information disclosure - SA-CONTRIB-2026-0391
+Project machine name:
+entity_print
+Date:
+2026-December-09
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:None/CI:Some/II:None/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-148964
+This module enables you to print any Drupal entity or view as a PDF.
+The module doesn't sufficiently confirm access to content before saving it to PDF, leading to an information disclosure vulnerability.
+Read more
+about Entity Print - Moderately critical - Information disclosure - SA-CONTRIB-2026-0391
+Keycloak User Sync - Critical - Access bypass - SA-CONTRIB-2026-0390
+Project machine name:
+keycloak_user_sync
+Date:
+2026-December-09
+Security risk:
+Critical
+15 ∕ 25 AC:Basic/A:None/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-148963
+This module creates, updates or deletes the Keycloak account of a Drupal user when the user is created, saved, or deleted.
+The module doesn't sufficiently verify that a Keycloak account belongs to the Drupal account. This can lead to the takeover or deletion of Keycloak accounts that belong to other people.
+Read more
+about Keycloak User Sync - Critical - Access bypass - SA-CONTRIB-2026-0390
+Augmentor AI - Critical - Cross-site scripting - SA-CONTRIB-2026-0389
+Project machine name:
+augmentor
+Date:
+2026-December-09
+Security risk:
+Critical
+15 ∕ 25 AC:Complex/A:None/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-148962
+This module allows content to be augmented through connections with external services, such as AI providers. It also provides configurable actions that store the service's response in fields on the content.
+The module doesn't check whether the user running an action may use the text format configured for its output leading to a cross-site scripting vulnerability.
+Read more
+about Augmentor AI - Critical - Cross-site scripting - SA-CONTRIB-2026-0389
+Augmentor AI - Critical - Access bypass - SA-CONTRIB-2026-0388
+Project machine name:
+augmentor
+Date:
+2026-December-09
+Security risk:
+Critical
+16 ∕ 25 AC:Basic/A:None/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-148961
+This module allows content to be augmented through connections with external services, such as AI providers. It also provides configurable actions that run an augmentor on content, for example in bulk from a view.
+The module doesn't sufficiently check access when these actions run. A user who can use a view offering one of these actions can run it on content they aren't allowed to edit.
+Read more
+about Augmentor AI - Critical - Access bypass - SA-CONTRIB-2026-0388
+Spambot - Critical - PHP object injection - SA-CONTRIB-2026-0387
+Project machine name:
+spambot
+Date:
+2026-December-09
+Security risk:
+Critical
+17 ∕ 25 AC:Complex/A:None/CI:All/II:All/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-148960
+The Spambot module protects user registration and webforms against known spammers by checking the e-mail address, username and IP address against the Stop Forum Spam online database.
+The module did not safely handle API responses, which could lead to remote code execution via PHP object injection.
+This vulnerability is mitigated by the fact that the attacker must be able to tamper with an API response.
+Read more
+about Spambot - Critical - PHP object injection - SA-CONTRIB-2026-0387
+BankID - Critical - Access bypass - SA-CONTRIB-2026-0386
+Project machine name:
+bankid
+Date:
+2026-December-09
+Security risk:
+Critical
+18 ∕ 25 AC:Basic/A:None/CI:Some/II:All/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-148959
+This module enables you to authenticate users with Swedish BankID.
+The module doesn't sufficiently verify that a BankID authentication was actually completed before logging in a user. An attacker could send a specially crafted login request to log in as another user, including users with administrative permissions, without holding a valid BankID.
+Read more
+about BankID - Critical - Access bypass - SA-CONTRIB-2026-0386
+Persistent Visitor Parameters - Critical - PHP Object Injection - SA-CONTRIB-2026-0385
+Project machine name:
+persistent_visitor_parameters
+Date:
+2026-December-09
+Security risk:
+Critical
+18 ∕ 25 AC:Basic/A:None/CI:All/II:All/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-148958
+This module enables you to store selected URL query parameters and server variables of anonymous visitors, such as UTM parameters and the referrer, in a cookie, the session or the private tempstore.
+The module doesn't sufficiently validate the contents of the cookie before executing them leading to remote code execution via gadget chain.
+Read more
+about Persistent Visitor Parameters - Critical - PHP Object Injection - SA-CONTRIB-2026-0385
+Login History - Moderately critical - Information disclosure - SA-CONTRIB-2026-384
+Project machine name:
+login_history
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:None/A:User/CI:Some/II:None/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142519
+This module records user logins and provides a report of each user's login history.
+The module doesn't sufficiently check user access to the login history report, resulting in information disclosure of some sensitive information.
+This vulnerability is mitigated by the fact that an attacker must have a role with the permission
+View own login history
+.
+Read more
+about Login History - Moderately critical - Information disclosure - SA-CONTRIB-2026-384
+AI Content Translator - Moderately critical - Access bypass - SA-CONTRIB-2026-383
+Project machine name:
+ai_content_translator
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142517
+This module lets editors translate content with an AI service.
+The module doesn't sufficiently check access to the content it translates. The module can also change interface translations without the
+Translate interface text
+permission. Furthermore, a user with the
+Translate content with AI
+permission can start translations of content they are not allowed to view or translate. That content is sent to the configured AI service and the translation is saved on the site.
+Read more
+about AI Content Translator - Moderately critical - Access bypass - SA-CONTRIB-2026-383
+Commerce Checkout URL - Moderately critical - Information disclosure - SA-CONTRIB-2026-382
+Project machine name:
+commerce_checkout_url
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:None/CI:Some/II:None/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142436
+This module enables you to generate HMAC-protected links to commerce orders in the checkout process.
+The module doesn't sufficiently validate the access token used to authenticate access to the order, leading to disclosure of sensitive information.
+Read more
+about Commerce Checkout URL - Moderately critical - Information disclosure - SA-CONTRIB-2026-382
+Geofield Map - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-381
+Project machine name:
+geofield_map
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142435
+This module is an advanced Geofield mapping solution compatible with Geofield and Google Maps.
+The module does not correctly sanitize some data. As a result, a user who can create or edit content can store JavaScript that runs for every visitor who opens the marker, administrators included. This can lead to cross-site scripting (XSS).
+Read more
+about Geofield Map - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-381
+Simple password policy - Critical - Password request check bypass - SA-CONTRIB-2026-380
+Project machine name:
+simple_password_policy
+Date:
+2026-December-02
+Security risk:
+Critical
+15 ∕ 25 AC:Basic/A:None/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-142434
+This module enables you to set up a simple password policy.
+The module doesn't sufficiently check if a user has permission in every scenario to request a password.
+This vulnerability is mitigated by the fact that the website must have been configured to not allow a password request.
+Read more
+about Simple password policy - Critical - Password request check bypass - SA-CONTRIB-2026-380
+Access Filter - Critical - Access bypass - SA-CONTRIB-2026-379
+Project machine name:
+access_filter
+Date:
+2026-December-02
+Security risk:
+Critical
+16 ∕ 25 AC:Basic/A:None/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142433
+This module enables you to restrict access to pages.
+The module doesn't sufficiently restrict access when regular expressions are used leading to access bypass.
+Read more
+about Access Filter - Critical - Access bypass - SA-CONTRIB-2026-379
+Skribble Digital Signatur Integration - Moderately critical - Information disclosure - SA-CONTRIB-2026-378
+Project machine name:
+skribble
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+12 ∕ 25 AC:Complex/A:None/CI:Some/II:None/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142432
+This module enables you to request digital signatures for documents through the Skribble service. When the default setting for
+Use protected download links
+is enabled , the module sends Skribble a time-limited, HMAC-signed link to download the document.
+The module doesn't sufficiently validate the access token of these links.
+This vulnerability is mitigated by the fact that an attacker needs a valid protected download link to access the content.
+Read more
+about Skribble Digital Signatur Integration - Moderately critical - Information disclosure - SA-CONTRIB-2026-378
+Single directory component Embed - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-377
+Project machine name:
+sdc_embed
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142431
+SDC Embed adds a CKEditor 5 toolbar button for embedding Single Directory Components (SDC) from the active theme. These are embedded directly into rich-text content via JSON-formatted input.
+That JSON comes from the content author, but is passed to Drupal's component render element without sufficient validation, which can led to cross-site scripting (XSS).
+This vulnerability is mitigated by the fact that the attacker needs permission to use a text format that has the
+Embed Single Directory Components
+filter enabled.
+Read more
+about Single directory component Embed - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-377
+Redirect Bulk - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-376
+Project machine name:
+redirect_bulk
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142430
+The Redirect Bulk module allows administrators to create multiple URL redirects.
+The module does not properly escape node titles in autocomplete suggestions, which could allow an attacker to execute JavaScript in an administrator's browser when a matching node appears in the suggestions. This can lead to cross-site scripting (XSS).
+This vulnerability is mitigated by the fact that an attacker must have permission to create published content.
+Read more
+about Redirect Bulk - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-376
+Protected Download - Moderately critical - Information disclosure - SA-CONTRIB-2026-375
+Project machine name:
+protected_download
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:None/CI:Some/II:None/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142429
+This module enables you to grant access to specific files for a limited period of time to anonymous users.
+The module doesn't sufficiently validate the access token used to authenticate file downloads.
+Read more
+about Protected Download - Moderately critical - Information disclosure - SA-CONTRIB-2026-375
+ECA Expression Language - Moderately critical - Expression injection - SA-CONTRIB-2026-374
+Project machine name:
+eca_expression_language
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+10 ∕ 25 AC:Basic/A:User/CI:Some/II:None/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-142428
+This module integrates the Symfony
+ExpressionLanguage
+component with the
+ECA
+module, providing a condition that evaluates an expression containing tokens.
+The module does not sufficiently sanitize token values used in expressions. An attacker able to control the value of such a token can alter how the condition is evaluated, bypassing the logic of the ECA model that relies on it.
+Read more
+about ECA Expression Language - Moderately critical - Expression injection - SA-CONTRIB-2026-374
+Direct Checkout by URL - Moderately critical - Improper input validation - SA-CONTRIB-2026-373
+Project machine name:
+direct_checkout_by_url
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:None/CI:None/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142427
+This module enables you to send customers directly to checkout with one or more products in their cart, using a URL that lists the products and their quantities.
+The module doesn't sufficiently validate the product quantities given in the URL. An attacker can use this to change the total of their own order, and complete checkout paying less than the store's price for the products.
+This vulnerability is mitigated by the fact that an attacker must have a role with the permission
+Use direct checkout
+.
+Read more
+about Direct Checkout by URL - Moderately critical - Improper input validation - SA-CONTRIB-2026-373
+Allowed Formats - Moderately critical - Access bypass - SA-CONTRIB-2026-372
+Project machine name:
+allowed_formats
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+12 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Uncommon
+CVE IDs:
+CVE-2026-142426
+This module allows site builders to hide the text format help and guidelines. In the past, the module also allowed site owners to restrict the text formats used by a text field (a feature that has since been moved to Drupal core).
+In certain conditions, the module allows regular editors to access text formats that were not allowed for a certain field, potentially leading to malicious content.
+This vulnerability is mitigated by the fact only sites which installed the module in previous versions are affacted. A fresh 3.x install is not vulnerable.
+Read more
+about Allowed Formats - Moderately critical - Access bypass - SA-CONTRIB-2026-372
+Commerce KBC Paypage - Critical - Unsupported - SA-CONTRIB-2026-371
+Project machine name:
+commerce_kbcpaypage
+Date:
+2026-December-02
+Security risk:
+Critical
+16 ∕ 25 AC:Complex/A:Admin/CI:All/II:All/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142425
+The Drupal Security Team is marking this project unsupported. There is a known security issue with the project that has not been fixed by the maintainer. If you would like to maintain this project, read the documentation on
+becoming the maintainer of a project that is unsupported for security reasons
+.
+Read more
+about Commerce KBC Paypage - Critical - Unsupported - SA-CONTRIB-2026-371
+Webhook Receiver - Critical - Access bypass - SA-CONTRIB-2026-370
+Project machine name:
+webhook_receiver
+Date:
+2026-December-02
+Security risk:
+Critical
+15 ∕ 25 AC:Complex/A:None/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142424
+This module provides a framework for receiving webhooks, protected by a secret token in the webhook URL.
+The module does not compare the token in constant time, so an attacker could potentially recover the token by measuring response times.
+Read more
+about Webhook Receiver - Critical - Access bypass - SA-CONTRIB-2026-370
+Translation Management Tool - Moderately critical - Access bypass - SA-CONTRIB-2026-369
+Project machine name:
+tmgmt
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+12 ∕ 25 AC:Basic/A:None/CI:None/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-142423
+This module provides a tool set for translating content from different sources.
+The module doesn't sufficiently check permissions, allowing an anonymous user to delete or abort translation job items that are in certain states.
+This vulnerability is mitigated by the fact that an attacker would need to know the job item ID and the job item must be in one of the affected statuses.
+Read more
+about Translation Management Tool - Moderately critical - Access bypass - SA-CONTRIB-2026-369
+Section Library - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-368
+Project machine name:
+section_library
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+13 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:Default
+CVE IDs:
+CVE-2026-142422
+This module enables the creation of reusable section templates for the Drupal core Layout Builder module.
+The module doesn't sufficiently sanitize the template label when it is displayed.
+This vulnerability is mitigated by the fact that an attacker must have a role with the permission
+Add section library templates
+.
+Read more
+about Section Library - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-368
+Search and Replace Scanner - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-367
+Project machine name:
+scanner
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142421
+The Search and Replace Scanner module provides a way for content administrators to search for specific strings across all (enabled) content and, optionally, replace the strings with something else.
+The module doesn't sufficiently sanitize for cross-site scripting (XSS) in the return results.
+This vulnerability is mitigated by the fact that an attacker must have a role with the permission "Perform search only" with a content item that contains inappropriate HTML in the title.
+Read more
+about Search and Replace Scanner - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-367
+OpenID Connect Client - Moderately critical - Authentication bypass - SA-CONTRIB-2026-366
+Project machine name:
+oidc
+Date:
+2026-December-02
+Security risk:
+Moderately critical
+14 ∕ 25 AC:Basic/A:User/CI:Some/II:Some/E:Theoretical/TD:All
+CVE IDs:
+CVE-2026-142420
+The module enables authentication via the OpenID Connect (oAuth2) protocol.
+The module doesn't sufficiently restrict access to generate a password reset link. As a result, users may be able to reset their passwords and log in without using the authentication provider.
+Read more
+about OpenID Connect Client - Moderately critical - Authentication bypass - SA-CONTRIB-2026-366
