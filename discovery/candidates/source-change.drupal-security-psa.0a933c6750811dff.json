@@ -1,0 +1,68 @@
+{
+  "affected_knowledge_ids": [],
+  "can_promote_to_knowledge": false,
+  "change_summary": {
+    "added_line_count": 11,
+    "added_sample": [
+      "SA-CORE-2026-020: Notice of increased risk and recommended mitigations - PSA-2026-12-21",
+      "Date:",
+      "2026-December-21",
+      "This public service announcement is a followup to",
+      "Drupal core - Critical - Information disclosure - SA-CORE-2026-020"
+    ],
+    "changed_region_count": 2,
+    "current_bytes": 8834,
+    "current_line_count": 152,
+    "deterministic": true,
+    "first_changed_line": 9,
+    "method": "normalized_line_diff",
+    "previous_bytes": 8566,
+    "previous_line_count": 149,
+    "removed_line_count": 8,
+    "removed_sample": [
+      "Normal Drupal core security window rescheduled for November 12, 2025 due to DrupalCon - PSA-2025-11-03",
+      "Date:",
+      "2025-November-03",
+      "The upcoming Drupal core",
+      "security release window"
+    ]
+  },
+  "current_hash": "sha256:db6b81fd2e7ca5a1b6c044837a6bff79e7ad094770e81e0c006220d2dbc54d34",
+  "discovered_at": "2026-12-21T15:29:54Z",
+  "engine_version": "0.1",
+  "id": "source-change.drupal-security-psa.0a933c6750811dff",
+  "is_knowledge_proposal": false,
+  "kind": "security-source-change",
+  "previous_hash": "sha256:5e477c68eff08c3cdb50c4506bfcaf18209ed871ff9417902c8e139a959f772e",
+  "provenance": {
+    "acquired_at": "2026-12-21T15:29:54Z",
+    "acquired_by": {
+      "name": "drupal-knowledge-acquisition-engine",
+      "version": "0.1"
+    },
+    "acquisition_channel": "external_authoritative_source",
+    "canonical_url": "https://www.drupal.org/security/psa",
+    "category": "security",
+    "content_length": 8834,
+    "content_type": "text/html; charset=utf-8",
+    "content_window": {
+      "end": "Pages",
+      "start": "Security public service announcements"
+    },
+    "etag": "\"1797866913-1\"",
+    "fetch_url": "https://www.drupal.org/security/psa",
+    "http_status": 200,
+    "last_modified": "Mon, 21 Dec 2026 15:28:33 GMT",
+    "normalization": "html_text",
+    "trust": "authoritative"
+  },
+  "review": null,
+  "review_required": true,
+  "review_state": "pending_review",
+  "run_id": "run.20261221T152954.3f2734fe",
+  "source_id": "drupal-security-psa",
+  "source_url": "https://www.drupal.org/security/psa",
+  "status": "review_required",
+  "summary": "Registered source content changed. A human review must decide whether trusted Drupal knowledge is affected.",
+  "trust": "authoritative"
+}

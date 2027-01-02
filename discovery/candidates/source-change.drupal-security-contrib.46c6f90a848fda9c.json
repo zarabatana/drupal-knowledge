@@ -1,0 +1,68 @@
+{
+  "affected_knowledge_ids": [],
+  "can_promote_to_knowledge": false,
+  "change_summary": {
+    "added_line_count": 90,
+    "added_sample": [
+      "JSON:API Search API - Moderately critical - Information disclosure - SA-CONTRIB-2026-0421",
+      "Project machine name:",
+      "jsonapi_search_api",
+      "Date:",
+      "2026-December-16"
+    ],
+    "changed_region_count": 2,
+    "current_bytes": 37604,
+    "current_line_count": 763,
+    "deterministic": true,
+    "first_changed_line": 10,
+    "method": "normalized_line_diff",
+    "previous_bytes": 37738,
+    "previous_line_count": 763,
+    "removed_line_count": 90,
+    "removed_sample": [
+      "Commerce KBC Paypage - Critical - Unsupported - SA-CONTRIB-2026-371",
+      "Project machine name:",
+      "commerce_kbcpaypage",
+      "Date:",
+      "2026-December-02"
+    ]
+  },
+  "current_hash": "sha256:b0e8ac3f2c58d7ca028ffb3a487ba2c415d5614ec0fce90eb8939682014767d3",
+  "discovered_at": "2026-12-16T21:06:56Z",
+  "engine_version": "0.1",
+  "id": "source-change.drupal-security-contrib.46c6f90a848fda9c",
+  "is_knowledge_proposal": false,
+  "kind": "security-source-change",
+  "previous_hash": "sha256:ed252d41aeeb6b9d78305293ccd732e1069a6af9487f965383cc275478102917",
+  "provenance": {
+    "acquired_at": "2026-12-16T21:06:56Z",
+    "acquired_by": {
+      "name": "drupal-knowledge-acquisition-engine",
+      "version": "0.1"
+    },
+    "acquisition_channel": "external_authoritative_source",
+    "canonical_url": "https://www.drupal.org/security/contrib",
+    "category": "security",
+    "content_length": 37604,
+    "content_type": "text/html; charset=utf-8",
+    "content_window": {
+      "end": "Pages",
+      "start": "Security advisories for contributed projects"
+    },
+    "etag": "\"1797455219-1\"",
+    "fetch_url": "https://www.drupal.org/security/contrib",
+    "http_status": 200,
+    "last_modified": "Wed, 16 Dec 2026 21:06:59 GMT",
+    "normalization": "auto",
+    "trust": "authoritative"
+  },
+  "review": null,
+  "review_required": true,
+  "review_state": "pending_review",
+  "run_id": "run.20261216T210656.b6632464",
+  "source_id": "drupal-security-contrib",
+  "source_url": "https://www.drupal.org/security/contrib",
+  "status": "review_required",
+  "summary": "Registered source content changed. A human review must decide whether trusted Drupal knowledge is affected.",
+  "trust": "authoritative"
+}

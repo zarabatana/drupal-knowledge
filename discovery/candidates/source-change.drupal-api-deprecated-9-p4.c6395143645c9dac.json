@@ -1,0 +1,63 @@
+{
+  "affected_knowledge_ids": [],
+  "can_promote_to_knowledge": false,
+  "change_summary": {
+    "added_line_count": 4,
+    "added_sample": [
+      "<div data-drupal-selector=\"edit-actions\" class=\"form-actions js-form-wrapper form-wrapper\" id=\"edit-actions\"><input data-drupal-selector=\"edit-submit\" type=\"sub…",
+      "<div class=\"views-element-container\"><div class=\"js-view-dom-id-98efcd0ff1ecf9166bb8a43bd70129aedc0144cc8de8c3cc08836bb00a2b4ea1\">",
+      "<input autocomplete=\"off\" data-drupal-selector=\"form-fxogi4ox4fbmsp7abtvrlviewxfpxlujb2uohrj7brg\" type=\"hidden\" name=\"form_build_id\" value=\"form-FXOGi4OX4FbmsP7…",
+      " <script type=\"application/json\" data-drupal-selector=\"drupal-settings-json\">{\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"api\\/drupal\\/deprecated\\/9\",…"
+    ],
+    "changed_region_count": 4,
+    "current_bytes": 58251,
+    "current_line_count": 712,
+    "deterministic": true,
+    "first_changed_line": 76,
+    "method": "normalized_line_diff",
+    "previous_bytes": 58254,
+    "previous_line_count": 712,
+    "removed_line_count": 4,
+    "removed_sample": [
+      "<div data-drupal-selector=\"edit-actions\" class=\"form-actions js-form-wrapper form-wrapper\" id=\"edit-actions--3\"><input data-drupal-selector=\"edit-submit\" type=\"…",
+      "<div class=\"views-element-container\"><div class=\"js-view-dom-id-7c18cf8516a171b402ae3c3547e5d2f5146a4c3c3a3757fe7bd6ea1c46477ef4\">",
+      "<input autocomplete=\"off\" data-drupal-selector=\"form-vlebnfmzmoj1eiyklu-pppebqgwv5jauh2uixhygo50\" type=\"hidden\" name=\"form_build_id\" value=\"form-vLEbnFMZMOj1EiY…",
+      " <script type=\"application/json\" data-drupal-selector=\"drupal-settings-json\">{\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"api\\/drupal\\/deprecated\\/9\",…"
+    ]
+  },
+  "current_hash": "sha256:f4d75ec3e1e9b4fa8a805b5a27689dffa6bd8d99f4e8f3f6ce638dd78a7bf5a2",
+  "discovered_at": "2026-12-08T18:33:46Z",
+  "engine_version": "0.1",
+  "id": "source-change.drupal-api-deprecated-9-p4.c6395143645c9dac",
+  "is_knowledge_proposal": false,
+  "kind": "release-source-change",
+  "previous_hash": "sha256:ccae3a79957f212b6433bd263ea039ac977ab9e835d0e29373297b9077e02b3d",
+  "provenance": {
+    "acquired_at": "2026-12-08T18:33:46Z",
+    "acquired_by": {
+      "name": "drupal-knowledge-acquisition-engine",
+      "version": "0.1"
+    },
+    "acquisition_channel": "external_authoritative_source",
+    "canonical_url": "https://api.drupal.org/api/drupal/deprecated/9",
+    "category": "api-lifecycle",
+    "content_length": 58251,
+    "content_type": "text/html; charset=utf-8",
+    "content_window": null,
+    "etag": null,
+    "fetch_url": "https://api.drupal.org/api/drupal/deprecated/9?page=4",
+    "http_status": 200,
+    "last_modified": null,
+    "normalization": "raw_text",
+    "trust": "authoritative"
+  },
+  "review": null,
+  "review_required": true,
+  "review_state": "pending_review",
+  "run_id": "run.20261208T183346.9049e101",
+  "source_id": "drupal-api-deprecated-9-p4",
+  "source_url": "https://api.drupal.org/api/drupal/deprecated/9",
+  "status": "review_required",
+  "summary": "Registered source content changed. A human review must decide whether trusted Drupal knowledge is affected.",
+  "trust": "authoritative"
+}

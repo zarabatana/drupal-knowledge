@@ -1,0 +1,68 @@
+{
+  "affected_knowledge_ids": [],
+  "can_promote_to_knowledge": false,
+  "change_summary": {
+    "added_line_count": 6,
+    "added_sample": [
+      "12.1.x / 12.1.0",
+      "17-Dec-2026",
+      "The fast_404.exclude_paths config is deprecated",
+      "12.1.x / 12.1.0",
+      "15-Dec-2026"
+    ],
+    "changed_region_count": 2,
+    "current_bytes": 4752,
+    "current_line_count": 153,
+    "deterministic": true,
+    "first_changed_line": 4,
+    "method": "normalized_line_diff",
+    "previous_bytes": 4791,
+    "previous_line_count": 153,
+    "removed_line_count": 6,
+    "removed_sample": [
+      "11.5.x / 11.5.0",
+      "04-Oct-2026",
+      "TrustedCallbackInterface::TRIGGER_SILENCED_DEPRECATION is deprecated and no longer triggers a deprecation",
+      "12.0.x / 12.0.0-beta2",
+      "03-Oct-2026"
+    ]
+  },
+  "current_hash": "sha256:43ead759bbc820e9f427439deaeeda68a7fe18da662610bc63d43b4833fd84d1",
+  "discovered_at": "2026-12-18T12:51:31Z",
+  "engine_version": "0.1",
+  "id": "source-change.drupal-core-change-records.80c5ae305b77e2e8",
+  "is_knowledge_proposal": false,
+  "kind": "release-source-change",
+  "previous_hash": "sha256:7c00b12a2da9e10be8433e17e7bbd42b0ea3c0b9e5d8f230438946b7dd06c8e5",
+  "provenance": {
+    "acquired_at": "2026-12-18T12:51:31Z",
+    "acquired_by": {
+      "name": "drupal-knowledge-acquisition-engine",
+      "version": "0.1"
+    },
+    "acquisition_channel": "external_authoritative_source",
+    "canonical_url": "https://www.drupal.org/list-changes/drupal",
+    "category": "change-records",
+    "content_length": 4752,
+    "content_type": "text/html; charset=utf-8",
+    "content_window": {
+      "end": "Pages",
+      "start": "Introduced in branch/version"
+    },
+    "etag": "\"1797598239-1\"",
+    "fetch_url": "https://www.drupal.org/list-changes/drupal",
+    "http_status": 200,
+    "last_modified": "Fri, 18 Dec 2026 12:50:39 GMT",
+    "normalization": "auto",
+    "trust": "authoritative"
+  },
+  "review": null,
+  "review_required": true,
+  "review_state": "pending_review",
+  "run_id": "run.20261218T125131.e69bf90e",
+  "source_id": "drupal-core-change-records",
+  "source_url": "https://www.drupal.org/list-changes/drupal",
+  "status": "review_required",
+  "summary": "Registered source content changed. A human review must decide whether trusted Drupal knowledge is affected.",
+  "trust": "authoritative"
+}
