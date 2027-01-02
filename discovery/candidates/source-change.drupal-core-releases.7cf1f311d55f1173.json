@@ -1,0 +1,57 @@
+{
+  "affected_knowledge_ids": [],
+  "can_promote_to_knowledge": false,
+  "change_summary": {
+    "added_line_count": 1,
+    "added_sample": [
+      "<release><name>drupal 12.0.1</name><version>12.0.1</version><tag>12.0.1</tag><status>published</status><release_link>https://classic.drupal.org/project/drupal/r…"
+    ],
+    "changed_region_count": 1,
+    "current_bytes": 579983,
+    "current_line_count": 14,
+    "deterministic": true,
+    "first_changed_line": 13,
+    "method": "normalized_line_diff",
+    "previous_bytes": 579983,
+    "previous_line_count": 14,
+    "removed_line_count": 1,
+    "removed_sample": [
+      "<release><name>drupal 12.0.1</name><version>12.0.1</version><tag>12.0.1</tag><status>published</status><release_link>https://classic.drupal.org/project/drupal/r…"
+    ]
+  },
+  "current_hash": "sha256:4adf3ce29717ad4721d489bcb62f537f17608670c7362dec9fd799af515e9c94",
+  "discovered_at": "2026-12-31T19:53:34Z",
+  "engine_version": "0.1",
+  "id": "source-change.drupal-core-releases.7cf1f311d55f1173",
+  "is_knowledge_proposal": false,
+  "kind": "security-source-change",
+  "previous_hash": "sha256:c23e8e4cadc631a5e06e921583adca0f13b2741f41205c434a9ad4a9b1e1d6d1",
+  "provenance": {
+    "acquired_at": "2026-12-31T19:53:34Z",
+    "acquired_by": {
+      "name": "drupal-knowledge-acquisition-engine",
+      "version": "0.1"
+    },
+    "acquisition_channel": "external_authoritative_source",
+    "canonical_url": "https://www.drupal.org/project/drupal/releases",
+    "category": "core-releases",
+    "content_length": 579983,
+    "content_type": "text/xml; charset=utf-8",
+    "content_window": null,
+    "etag": null,
+    "fetch_url": "https://updates.drupal.org/release-history/drupal/current",
+    "http_status": 200,
+    "last_modified": "Wed, 30 Dec 2026 22:38:23 GMT",
+    "normalization": "raw_text",
+    "trust": "authoritative"
+  },
+  "review": null,
+  "review_required": true,
+  "review_state": "pending_review",
+  "run_id": "run.20261231T195334.ac1eb92a",
+  "source_id": "drupal-core-releases",
+  "source_url": "https://www.drupal.org/project/drupal/releases",
+  "status": "review_required",
+  "summary": "Registered source content changed. A human review must decide whether trusted Drupal knowledge is affected.",
+  "trust": "authoritative"
+}

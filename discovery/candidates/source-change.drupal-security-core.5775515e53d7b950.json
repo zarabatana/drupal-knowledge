@@ -1,0 +1,68 @@
+{
+  "affected_knowledge_ids": [],
+  "can_promote_to_knowledge": false,
+  "change_summary": {
+    "added_line_count": 15,
+    "added_sample": [
+      "Drupal core - Critical - Information disclosure - SA-CORE-2026-020",
+      "Project machine name:",
+      "drupal",
+      "Date:",
+      "2026-December-16"
+    ],
+    "changed_region_count": 2,
+    "current_bytes": 34938,
+    "current_line_count": 794,
+    "deterministic": true,
+    "first_changed_line": 9,
+    "method": "normalized_line_diff",
+    "previous_bytes": 34954,
+    "previous_line_count": 796,
+    "removed_line_count": 17,
+    "removed_sample": [
+      "Drupal core - Moderately critical - Improper input validation - SA-CORE-2022-008",
+      "Project machine name:",
+      "drupal",
+      "Date:",
+      "2022-April-20"
+    ]
+  },
+  "current_hash": "sha256:f7c94c56e39f7b3cd49509adf8dd2e8a3471acc7355b583469e7787b15e3bf85",
+  "discovered_at": "2026-12-16T21:06:56Z",
+  "engine_version": "0.1",
+  "id": "source-change.drupal-security-core.5775515e53d7b950",
+  "is_knowledge_proposal": false,
+  "kind": "security-source-change",
+  "previous_hash": "sha256:d33217d4625b2cb1e5068b9ed3675fef8baad4b4781b6b903f822eb4b116a284",
+  "provenance": {
+    "acquired_at": "2026-12-16T21:06:56Z",
+    "acquired_by": {
+      "name": "drupal-knowledge-acquisition-engine",
+      "version": "0.1"
+    },
+    "acquisition_channel": "external_authoritative_source",
+    "canonical_url": "https://www.drupal.org/security/core",
+    "category": "security",
+    "content_length": 34938,
+    "content_type": "text/html; charset=utf-8",
+    "content_window": {
+      "end": "Pages",
+      "start": "Security advisories for Drupal core"
+    },
+    "etag": "\"1797455220-1\"",
+    "fetch_url": "https://www.drupal.org/security/core",
+    "http_status": 200,
+    "last_modified": "Wed, 16 Dec 2026 21:07:00 GMT",
+    "normalization": "auto",
+    "trust": "authoritative"
+  },
+  "review": null,
+  "review_required": true,
+  "review_state": "pending_review",
+  "run_id": "run.20261216T210656.b6632464",
+  "source_id": "drupal-security-core",
+  "source_url": "https://www.drupal.org/security/core",
+  "status": "review_required",
+  "summary": "Registered source content changed. A human review must decide whether trusted Drupal knowledge is affected.",
+  "trust": "authoritative"
+}
